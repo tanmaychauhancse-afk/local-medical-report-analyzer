@@ -1,0 +1,551 @@
+[
+  {
+    "loinc_code": "718-7",
+    "panel": "CBC",
+    "canonical_name": "Hemoglobin",
+    "aliases": ["hb", "hgb", "haemoglobin", "hemoglobin (hb)", "haemoglobin (hb)"],
+    "default_unit": "g/dL",
+    "ranges": [
+      {"sex": "M", "min_age": 18, "max_age": 120, "low": 13.0, "high": 17.0, "critical_low": 7.0, "critical_high": 20.0},
+      {"sex": "F", "min_age": 18, "max_age": 120, "low": 12.0, "high": 15.5, "critical_low": 7.0, "critical_high": 20.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "A protein in red blood cells that carries oxygen from your lungs to the rest of your body.",
+      "low_meaning": "Below-normal levels indicate anemia, often linked to iron, Vitamin B12, or folate deficiency, or blood loss.",
+      "high_meaning": "Elevated levels can be caused by dehydration, smoking, or living at high altitudes."
+    }
+  },
+  {
+    "loinc_code": "6690-2",
+    "panel": "CBC",
+    "canonical_name": "Total Leukocyte Count (WBC)",
+    "aliases": ["wbc", "tlc", "total wbc count", "total leucocyte count", "total leukocyte count", "white blood cell count"],
+    "default_unit": "cells/uL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 4000.0, "high": 11000.0, "critical_low": 2000.0, "critical_high": 30000.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "White blood cells are the core defense cells of your immune system that fight infections.",
+      "low_meaning": "Low WBC (leukopenia) can occur with viral infections, certain medications, nutritional deficiencies, or bone marrow conditions.",
+      "high_meaning": "Elevated WBC (leukocytosis) commonly points to an active bacterial infection, inflammation, physical stress, or smoking."
+    }
+  },
+  {
+    "loinc_code": "789-8",
+    "panel": "CBC",
+    "canonical_name": "Red Blood Cell Count (RBC)",
+    "aliases": ["rbc", "rbc count", "total rbc", "red blood cell count", "erythrocyte count"],
+    "default_unit": "million/uL",
+    "ranges": [
+      {"sex": "M", "min_age": 18, "max_age": 120, "low": 4.5, "high": 5.9, "critical_low": 2.5, "critical_high": 7.5},
+      {"sex": "F", "min_age": 18, "max_age": 120, "low": 4.1, "high": 5.1, "critical_low": 2.5, "critical_high": 7.5}
+    ],
+    "clinical_context": {
+      "what_it_does": "Counts the number of red blood cells carrying oxygen per microliter of blood.",
+      "low_meaning": "Low RBC count is associated with anemia, blood loss, or nutritional deficiencies.",
+      "high_meaning": "High RBC count can be caused by dehydration, smoking, or low oxygen levels."
+    }
+  },
+  {
+    "loinc_code": "4544-3",
+    "panel": "CBC",
+    "canonical_name": "Packed Cell Volume (PCV / Hematocrit)",
+    "aliases": ["pcv", "hematocrit", "haematocrit", "hct", "packed cell volume"],
+    "default_unit": "%",
+    "ranges": [
+      {"sex": "M", "min_age": 18, "max_age": 120, "low": 40.0, "high": 50.0, "critical_low": 21.0, "critical_high": 60.0},
+      {"sex": "F", "min_age": 18, "max_age": 120, "low": 36.0, "high": 46.0, "critical_low": 21.0, "critical_high": 60.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures the percentage of your blood volume made up of red blood cells.",
+      "low_meaning": "Low PCV typically accompanies anemia or overhydration.",
+      "high_meaning": "Elevated PCV is most commonly caused by dehydration or elevated red blood cell production."
+    }
+  },
+  {
+    "loinc_code": "787-2",
+    "panel": "CBC",
+    "canonical_name": "Mean Corpuscular Volume (MCV)",
+    "aliases": ["mcv", "mean corpuscular volume"],
+    "default_unit": "fL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 80.0, "high": 100.0, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures the average size of your red blood cells, helping classify types of anemia.",
+      "low_meaning": "Smaller-than-average red blood cells (microcytosis) are commonly linked to iron deficiency or thalassemia trait.",
+      "high_meaning": "Larger-than-average red blood cells (macrocytosis) are frequently linked to Vitamin B12 or folate deficiency."
+    }
+  },
+  {
+    "loinc_code": "785-6",
+    "panel": "CBC",
+    "canonical_name": "Mean Corpuscular Hemoglobin (MCH)",
+    "aliases": ["mch", "mean corpuscular hemoglobin", "mean corpuscular haemoglobin"],
+    "default_unit": "pg",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 27.0, "high": 32.0, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures the average amount of oxygen-carrying hemoglobin inside each red blood cell.",
+      "low_meaning": "Low MCH often occurs alongside iron deficiency anemia.",
+      "high_meaning": "High MCH is often seen with larger red blood cells from Vitamin B12 or folate deficiency."
+    }
+  },
+  {
+    "loinc_code": "786-4",
+    "panel": "CBC",
+    "canonical_name": "Mean Corpuscular Hemoglobin Concentration (MCHC)",
+    "aliases": ["mchc", "mean corpuscular hemoglobin concentration"],
+    "default_unit": "g/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 32.0, "high": 36.0, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures the average concentration of hemoglobin inside a given volume of red blood cells.",
+      "low_meaning": "Low MCHC indicates paler red blood cells (hypochromia), commonly seen in iron deficiency.",
+      "high_meaning": "High MCHC can occur with dehydration or specific red blood cell membrane conditions."
+    }
+  },
+  {
+    "loinc_code": "788-0",
+    "panel": "CBC",
+    "canonical_name": "Red Cell Distribution Width (RDW-CV)",
+    "aliases": ["rdw", "rdw-cv", "red cell distribution width", "rdw cv"],
+    "default_unit": "%",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 11.5, "high": 14.5, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures variation in the size of your red blood cells.",
+      "low_meaning": "A low value indicates uniform red blood cell size and is rarely a clinical concern.",
+      "high_meaning": "An elevated RDW means red blood cells vary widely in size, often an early sign of iron, B12, or folate deficiency."
+    }
+  },
+  {
+    "loinc_code": "777-3",
+    "panel": "CBC",
+    "canonical_name": "Platelet Count",
+    "aliases": ["platelets", "platelet count", "plt", "thrombocyte count"],
+    "default_unit": "cells/uL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 150000.0, "high": 450000.0, "critical_low": 50000.0, "critical_high": 1000000.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "Platelets are tiny blood cell fragments that help your blood clot to stop bleeding.",
+      "low_meaning": "Low platelets (thrombocytopenia) can occur with viral fevers (such as dengue), certain medications, or B12 deficiency, increasing bruising or bleeding risk.",
+      "high_meaning": "High platelets (thrombocytosis) can be a temporary reaction to inflammation, infection, or iron deficiency."
+    }
+  },
+  {
+    "loinc_code": "2093-3",
+    "panel": "Lipid Profile",
+    "canonical_name": "Total Cholesterol",
+    "aliases": ["cholesterol total", "total cholesterol", "serum cholesterol", "s. cholesterol", "cholesterol"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": null, "high": 200.0, "critical_low": null, "critical_high": 300.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures the combined amount of HDL, LDL, and VLDL cholesterol circulating in your blood.",
+      "low_meaning": "Very low cholesterol is uncommon and usually not a concern unless linked to malnutrition or hyperthyroidism.",
+      "high_meaning": "Levels of 200–239 mg/dL are borderline high and 240 mg/dL or above are high, increasing long-term cardiovascular risk."
+    }
+  },
+  {
+    "loinc_code": "2571-8",
+    "panel": "Lipid Profile",
+    "canonical_name": "Triglycerides",
+    "aliases": ["triglycerides", "serum triglycerides", "tg", "triglyceride"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": null, "high": 150.0, "critical_low": null, "critical_high": 500.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "A type of fat in your blood used for energy, heavily influenced by recent meals, refined carbohydrates, and sugars.",
+      "low_meaning": "Low triglyceride levels are generally healthy.",
+      "high_meaning": "Elevated triglycerides (150 mg/dL or higher) are linked to diets high in sugars/refined carbs, excess weight, insulin resistance, or alcohol intake."
+    }
+  },
+  {
+    "loinc_code": "2085-9",
+    "panel": "Lipid Profile",
+    "canonical_name": "HDL Cholesterol",
+    "aliases": ["hdl cholesterol", "hdl", "serum hdl", "hdl-c", "high density lipoprotein"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "M", "min_age": 18, "max_age": 120, "low": 40.0, "high": null, "critical_low": null, "critical_high": null},
+      {"sex": "F", "min_age": 18, "max_age": 120, "low": 50.0, "high": null, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Known as 'good' cholesterol because it helps clear excess cholesterol from blood vessels back to the liver.",
+      "low_meaning": "Low HDL reduces protective clearance of cholesterol and is often linked to sedentary lifestyle, smoking, or insulin resistance.",
+      "high_meaning": "Higher HDL levels are generally protective for heart health."
+    }
+  },
+  {
+    "loinc_code": "13457-7",
+    "panel": "Lipid Profile",
+    "canonical_name": "LDL Cholesterol",
+    "aliases": ["ldl cholesterol", "ldl", "ldl-c", "low density lipoprotein", "ldl cholesterol direct"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": null, "high": 100.0, "critical_low": null, "critical_high": 190.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "Known as 'bad' cholesterol because excess amounts can build up as plaque inside artery walls.",
+      "low_meaning": "Lower LDL levels are generally desirable for reducing cardiovascular risk.",
+      "high_meaning": "Elevated LDL (above 100 mg/dL, or above 130 mg/dL borderline) increases the risk of arterial plaque buildup over time."
+    }
+  },
+  {
+    "loinc_code": "13458-5",
+    "panel": "Lipid Profile",
+    "canonical_name": "VLDL Cholesterol",
+    "aliases": ["vldl cholesterol", "vldl", "vldl-c", "very low density lipoprotein"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": null, "high": 30.0, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Carries triglycerides through your bloodstream to tissues.",
+      "low_meaning": "Low VLDL levels are generally healthy.",
+      "high_meaning": "Elevated VLDL usually mirrors high triglycerides and contributes to plaque buildup."
+    }
+  },
+  {
+    "loinc_code": "1975-2",
+    "panel": "LFT",
+    "canonical_name": "Total Bilirubin",
+    "aliases": ["bilirubin total", "total bilirubin", "serum bilirubin total", "s. bilirubin total"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 0.2, "high": 1.2, "critical_low": null, "critical_high": 12.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "A yellow pigment produced when old red blood cells break down, processed and cleared by the liver.",
+      "low_meaning": "Low bilirubin is generally not a clinical concern.",
+      "high_meaning": "Elevated bilirubin can indicate liver inflammation, bile duct blockage, Gilbert's syndrome, or increased red blood cell breakdown, and may cause jaundice if high."
+    }
+  },
+  {
+    "loinc_code": "1968-7",
+    "panel": "LFT",
+    "canonical_name": "Direct Bilirubin (Conjugated)",
+    "aliases": ["bilirubin direct", "direct bilirubin", "conjugated bilirubin", "bilirubin conjugated"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 0.0, "high": 0.3, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures water-soluble bilirubin that has already been processed by the liver for excretion in bile.",
+      "low_meaning": "Low direct bilirubin is normal.",
+      "high_meaning": "Elevated direct bilirubin points toward liver cell stress or slowed bile flow."
+    }
+  },
+  {
+    "loinc_code": "1742-6",
+    "panel": "LFT",
+    "canonical_name": "ALT (SGPT)",
+    "aliases": ["sgpt", "alt", "alt (sgpt)", "sgpt (alt)", "alanine aminotransferase", "alanine transaminase"],
+    "default_unit": "U/L",
+    "ranges": [
+      {"sex": "M", "min_age": 18, "max_age": 120, "low": 7.0, "high": 55.0, "critical_low": null, "critical_high": 500.0},
+      {"sex": "F", "min_age": 18, "max_age": 120, "low": 7.0, "high": 45.0, "critical_low": null, "critical_high": 500.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "An enzyme found primarily inside liver cells; released into the blood when liver cells are irritated or inflamed.",
+      "low_meaning": "Low SGPT/ALT is generally normal.",
+      "high_meaning": "Elevated SGPT/ALT is a sensitive marker of liver irritation, commonly linked to fatty liver, viral hepatitis, medications, or alcohol."
+    }
+  },
+  {
+    "loinc_code": "1920-8",
+    "panel": "LFT",
+    "canonical_name": "AST (SGOT)",
+    "aliases": ["sgot", "ast", "ast (sgot)", "sgot (ast)", "aspartate aminotransferase", "aspartate transaminase"],
+    "default_unit": "U/L",
+    "ranges": [
+      {"sex": "M", "min_age": 18, "max_age": 120, "low": 8.0, "high": 48.0, "critical_low": null, "critical_high": 500.0},
+      {"sex": "F", "min_age": 18, "max_age": 120, "low": 8.0, "high": 43.0, "critical_low": null, "critical_high": 500.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "An enzyme present in the liver as well as heart and skeletal muscles.",
+      "low_meaning": "Low SGOT/AST is generally normal.",
+      "high_meaning": "Elevated SGOT/AST can reflect liver inflammation (such as fatty liver or hepatitis) or recent strenuous muscle exertion."
+    }
+  },
+  {
+    "loinc_code": "6768-6",
+    "panel": "LFT",
+    "canonical_name": "Alkaline Phosphatase (ALP)",
+    "aliases": ["alp", "alkaline phosphatase", "alk phos", "serum alkaline phosphatase"],
+    "default_unit": "U/L",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 40.0, "high": 129.0, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "An enzyme concentrated in the liver's bile ducts and in bones.",
+      "low_meaning": "Low ALP is uncommon and occasionally linked to zinc or magnesium deficiency.",
+      "high_meaning": "Elevated ALP can point to bile duct congestion, liver conditions, or increased bone turnover (including Vitamin D deficiency)."
+    }
+  },
+  {
+    "loinc_code": "2324-2",
+    "panel": "LFT",
+    "canonical_name": "Gamma-Glutamyl Transferase (GGT)",
+    "aliases": ["ggt", "ggtp", "gamma gt", "gamma glutamyl transferase"],
+    "default_unit": "U/L",
+    "ranges": [
+      {"sex": "M", "min_age": 18, "max_age": 120, "low": 8.0, "high": 61.0, "critical_low": null, "critical_high": null},
+      {"sex": "F", "min_age": 18, "max_age": 120, "low": 5.0, "high": 36.0, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "A liver and bile-duct enzyme that helps distinguish liver/bile causes of high ALP from bone causes.",
+      "low_meaning": "Low GGT is normal.",
+      "high_meaning": "Elevated GGT is commonly associated with bile duct stress, fatty liver, alcohol intake, or certain medications."
+    }
+  },
+  {
+    "loinc_code": "2885-2",
+    "panel": "LFT",
+    "canonical_name": "Total Protein",
+    "aliases": ["total protein", "protein total", "serum total protein", "proteins total"],
+    "default_unit": "g/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 6.0, "high": 8.3, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures the combined levels of albumin and globulin proteins in your blood.",
+      "low_meaning": "Low total protein can be linked to poor protein intake, malabsorption, liver disease, or protein loss through the kidneys.",
+      "high_meaning": "Elevated total protein can occur with dehydration or chronic inflammation."
+    }
+  },
+  {
+    "loinc_code": "1751-7",
+    "panel": "LFT",
+    "canonical_name": "Serum Albumin",
+    "aliases": ["albumin", "serum albumin", "s. albumin"],
+    "default_unit": "g/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 3.5, "high": 5.2, "critical_low": 2.0, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "The main protein made by the liver; keeps fluid inside blood vessels and transports hormones and nutrients.",
+      "low_meaning": "Low albumin can result from reduced liver synthesis, inadequate protein nutrition, inflammation, or kidney protein loss.",
+      "high_meaning": "Elevated albumin is most often caused by dehydration."
+    }
+  },
+  {
+    "loinc_code": "2160-0",
+    "panel": "KFT",
+    "canonical_name": "Serum Creatinine",
+    "aliases": ["creatinine", "serum creatinine", "s. creatinine", "creat"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "M", "min_age": 18, "max_age": 120, "low": 0.7, "high": 1.3, "critical_low": null, "critical_high": 5.0},
+      {"sex": "F", "min_age": 18, "max_age": 120, "low": 0.6, "high": 1.1, "critical_low": null, "critical_high": 5.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "A normal muscle breakdown waste product filtered out of the blood by the kidneys.",
+      "low_meaning": "Slightly low creatinine is common with lower muscle mass and is rarely a concern.",
+      "high_meaning": "Elevated creatinine suggests reduced kidney filtration, dehydration, or high muscle mass/creatine supplement use."
+    }
+  },
+  {
+    "loinc_code": "3094-0",
+    "panel": "KFT",
+    "canonical_name": "Blood Urea Nitrogen (BUN)",
+    "aliases": ["bun", "blood urea nitrogen", "urea nitrogen"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 7.0, "high": 20.0, "critical_low": null, "critical_high": 80.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures nitrogen from urea, a waste product formed when the body breaks down dietary protein.",
+      "low_meaning": "Low BUN can occur with low protein intake or overhydration.",
+      "high_meaning": "Elevated BUN can be linked to dehydration, high-protein diets, or reduced kidney clearance."
+    }
+  },
+  {
+    "loinc_code": "3091-6",
+    "panel": "KFT",
+    "canonical_name": "Blood Urea",
+    "aliases": ["urea", "blood urea", "serum urea", "s. urea"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 15.0, "high": 45.0, "critical_low": null, "critical_high": 150.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures total urea waste formed from protein metabolism and cleared by the kidneys.",
+      "low_meaning": "Low urea is typically harmless and may reflect low protein intake.",
+      "high_meaning": "High blood urea is commonly associated with dehydration, high protein intake, or decreased kidney function."
+    }
+  },
+  {
+    "loinc_code": "3084-1",
+    "panel": "KFT",
+    "canonical_name": "Serum Uric Acid",
+    "aliases": ["uric acid", "serum uric acid", "s. uric acid"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "M", "min_age": 18, "max_age": 120, "low": 3.5, "high": 7.2, "critical_low": null, "critical_high": 12.0},
+      {"sex": "F", "min_age": 18, "max_age": 120, "low": 2.6, "high": 6.0, "critical_low": null, "critical_high": 12.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "A waste product formed from breaking down purines found in foods and body cells.",
+      "low_meaning": "Low uric acid is rarely clinically significant.",
+      "high_meaning": "Elevated uric acid (hyperuricemia) can lead to gout joint flares or kidney stones and is linked to purine-rich foods, sugary drinks, or reduced kidney excretion."
+    }
+  },
+  {
+    "loinc_code": "33914-3",
+    "panel": "KFT",
+    "canonical_name": "Estimated GFR (eGFR)",
+    "aliases": ["egfr", "estimated gfr", "glomerular filtration rate"],
+    "default_unit": "mL/min/1.73m2",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 60.0, "high": null, "critical_low": 15.0, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Estimates how efficiently your kidneys filter waste from your blood per minute.",
+      "low_meaning": "An eGFR persistently below 60 indicates reduced kidney filtration capacity and warrants physician evaluation.",
+      "high_meaning": "Values above 60 (especially 90+) indicate healthy kidney filtering capacity."
+    }
+  },
+  {
+    "loinc_code": "2951-2",
+    "panel": "KFT",
+    "canonical_name": "Serum Sodium",
+    "aliases": ["sodium", "serum sodium", "s. sodium", "na", "na+"],
+    "default_unit": "mmol/L",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 136.0, "high": 145.0, "critical_low": 120.0, "critical_high": 160.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "An essential electrolyte that regulates fluid balance, blood pressure, and nerve/muscle signaling.",
+      "low_meaning": "Low sodium (hyponatremia) can result from excess fluid retention, vomiting/diarrhea, or certain blood pressure medications.",
+      "high_meaning": "High sodium (hypernatremia) is most commonly linked to dehydration."
+    }
+  },
+  {
+    "loinc_code": "2823-3",
+    "panel": "KFT",
+    "canonical_name": "Serum Potassium",
+    "aliases": ["potassium", "serum potassium", "s. potassium", "k", "k+"],
+    "default_unit": "mmol/L",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 3.5, "high": 5.1, "critical_low": 2.8, "critical_high": 6.2}
+    ],
+    "clinical_context": {
+      "what_it_does": "A vital electrolyte necessary for steady heart rhythm, nerve signals, and muscle contraction.",
+      "low_meaning": "Low potassium (hypokalemia) can occur from fluid loss (vomiting/diarrhea) or diuretic medications and may cause muscle cramps or weakness.",
+      "high_meaning": "High potassium (hyperkalemia) can be linked to reduced kidney excretion, certain medications, or sample hemolysis, and requires prompt review."
+    }
+  },
+  {
+    "loinc_code": "3016-3",
+    "panel": "Thyroid",
+    "canonical_name": "TSH (Thyroid Stimulating Hormone)",
+    "aliases": ["tsh", "thyroid stimulating hormone", "s. tsh", "tsh ultra sensitive", "ultrasensitive tsh"],
+    "default_unit": "uIU/mL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 0.4, "high": 4.2, "critical_low": 0.05, "critical_high": 20.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "A pituitary hormone that signals your thyroid gland to produce metabolism-regulating hormones.",
+      "low_meaning": "Low TSH typically suggests an overactive thyroid (hyperthyroidism) or excess thyroid medication.",
+      "high_meaning": "Elevated TSH usually indicates an underactive thyroid (hypothyroidism), where the body works harder to stimulate the thyroid."
+    }
+  },
+  {
+    "loinc_code": "3051-0",
+    "panel": "Thyroid",
+    "canonical_name": "Free T3 (FT3)",
+    "aliases": ["free t3", "ft3", "free triiodothyronine", "f-t3"],
+    "default_unit": "pg/mL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 2.0, "high": 4.4, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures the unbound, active form of T3 thyroid hormone available to regulate body metabolism and energy.",
+      "low_meaning": "Low Free T3 can accompany hypothyroidism or severe non-thyroidal illness.",
+      "high_meaning": "Elevated Free T3 is associated with hyperthyroidism."
+    }
+  },
+  {
+    "loinc_code": "3024-7",
+    "panel": "Thyroid",
+    "canonical_name": "Free T4 (FT4)",
+    "aliases": ["free t4", "ft4", "free thyroxine", "f-t4"],
+    "default_unit": "ng/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 0.8, "high": 1.8, "critical_low": null, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures the unbound thyroxine hormone circulating in the blood ready to convert into active T3.",
+      "low_meaning": "Low Free T4 alongside high TSH indicates overt hypothyroidism.",
+      "high_meaning": "Elevated Free T4 alongside low TSH indicates hyperthyroidism or excess thyroid hormone dosing."
+    }
+  },
+  {
+    "loinc_code": "4548-4",
+    "panel": "Diabetes",
+    "canonical_name": "HbA1c (Glycated Hemoglobin)",
+    "aliases": ["hba1c", "glycated hemoglobin", "glycosylated haemoglobin", "a1c", "hba1c (glycated hemoglobin)"],
+    "default_unit": "%",
+    "ranges": [
+      {"sex": "ALL", "min_age": 0, "max_age": 120, "low": 4.0, "high": 5.6, "critical_low": null, "critical_high": 10.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures your average blood sugar levels over the past 2 to 3 months.",
+      "low_meaning": "Unusually low levels can occasionally point to frequent low blood sugar episodes or red blood cell turnover variations.",
+      "high_meaning": "Levels between 5.7% and 6.4% suggest prediabetes; 6.5% or higher generally indicates diabetes."
+    }
+  },
+  {
+    "loinc_code": "1558-6",
+    "panel": "Diabetes",
+    "canonical_name": "Fasting Blood Glucose",
+    "aliases": ["fasting blood sugar", "fbs", "fasting glucose", "glucose fasting", "blood glucose fasting", "plasma glucose fasting"],
+    "default_unit": "mg/dL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 70.0, "high": 99.0, "critical_low": 50.0, "critical_high": 400.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "Measures blood sugar after at least 8 hours without food to evaluate baseline glucose regulation.",
+      "low_meaning": "Values below 70 mg/dL indicate low blood sugar (hypoglycemia), which can cause shakiness, sweating, or dizziness.",
+      "high_meaning": "Values of 100–125 mg/dL indicate impaired fasting glucose (prediabetes), and 126 mg/dL or higher on repeat testing indicates diabetes."
+    }
+  },
+  {
+    "loinc_code": "1989-3",
+    "panel": "Vitamins",
+    "canonical_name": "Vitamin D (25-Hydroxy)",
+    "aliases": ["vitamin d", "25-oh vitamin d", "vit d total", "25 hydroxy vitamin d", "vit d3", "25-oh vitamin d total"],
+    "default_unit": "ng/mL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 0, "max_age": 120, "low": 30.0, "high": 100.0, "critical_low": 10.0, "critical_high": 150.0}
+    ],
+    "clinical_context": {
+      "what_it_does": "Supports calcium absorption, bone strength, immune function, and muscle recovery.",
+      "low_meaning": "Levels under 20 ng/mL indicate deficiency and 20–29 ng/mL indicate insufficiency, very common with limited sun exposure.",
+      "high_meaning": "Excessively high levels are rare and usually result from over-supplementation."
+    }
+  },
+  {
+    "loinc_code": "2132-9",
+    "panel": "Vitamins",
+    "canonical_name": "Vitamin B12 (Cobalamin)",
+    "aliases": ["vitamin b12", "vit b12", "cyanocobalamin", "cobalamin", "serum vitamin b12"],
+    "default_unit": "pg/mL",
+    "ranges": [
+      {"sex": "ALL", "min_age": 18, "max_age": 120, "low": 200.0, "high": 900.0, "critical_low": 100.0, "critical_high": null}
+    ],
+    "clinical_context": {
+      "what_it_does": "Essential for healthy nerve function, DNA synthesis, and red blood cell production.",
+      "low_meaning": "Low Vitamin B12 is common in vegetarian diets or reduced stomach absorption, and can cause fatigue, tingling in hands/feet, or anemia.",
+      "high_meaning": "High B12 levels are typically due to recent B12 supplements or injections and are rarely harmful."
+    }
+  }
+] 

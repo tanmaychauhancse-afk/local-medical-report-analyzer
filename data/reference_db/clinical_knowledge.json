@@ -1,0 +1,72 @@
+[
+  {
+    "id": "unmapped_crp",
+    "type": "biomarker_info",
+    "title": "C-Reactive Protein (CRP / hs-CRP)",
+    "tags": ["crp", "c-reactive protein", "hs-crp", "high sensitivity crp", "inflammation"],
+    "content": "C-Reactive Protein (CRP) is produced by the liver in response to inflammation. Elevated CRP indicates acute infection, tissue injury, or chronic systemic inflammation, while hs-CRP helps assess cardiovascular inflammation risk."
+  },
+  {
+    "id": "unmapped_ferritin",
+    "type": "biomarker_info",
+    "title": "Serum Ferritin",
+    "tags": ["ferritin", "serum ferritin", "iron stores"],
+    "content": "Ferritin is the primary iron-storage protein in the body. Low ferritin is the earliest and most specific indicator of depleted iron stores, while elevated ferritin can reflect inflammation, liver stress, or iron overload."
+  },
+  {
+    "id": "unmapped_esr",
+    "type": "biomarker_info",
+    "title": "Erythrocyte Sedimentation Rate (ESR)",
+    "tags": ["esr", "erythrocyte sedimentation rate", "sed rate"],
+    "content": "ESR measures how quickly red blood cells settle at the bottom of a test tube. An elevated ESR is a non-specific sign of inflammation, infection, or autoimmune activity."
+  },
+  {
+    "id": "unmapped_homocysteine",
+    "type": "biomarker_info",
+    "title": "Serum Homocysteine",
+    "tags": ["homocysteine", "serum homocysteine"],
+    "content": "Homocysteine is an amino acid broken down by Vitamins B12, B6, and folate. Elevated levels are commonly linked to Vitamin B12 or folate deficiency and are associated with vascular health."
+  },
+  {
+    "id": "pattern_microcytic_anemia",
+    "type": "clinical_pattern",
+    "title": "Low Hemoglobin with Low MCV (Microcytic Pattern)",
+    "tags": ["Hemoglobin LOW", "Mean Corpuscular Volume (MCV) LOW", "Mean Corpuscular Hemoglobin (MCH) LOW"],
+    "content": "Pattern Note: Low Hemoglobin combined with smaller-than-normal red blood cells (low MCV) is a classic microcytic pattern, most commonly associated with iron deficiency anemia or thalassemia trait. Physicians often evaluate serum ferritin and iron studies next."
+  },
+  {
+    "id": "pattern_macrocytic_anemia",
+    "type": "clinical_pattern",
+    "title": "Low Hemoglobin with High MCV (Macrocytic Pattern)",
+    "tags": ["Hemoglobin LOW", "Mean Corpuscular Volume (MCV) HIGH", "Vitamin B12 (Cobalamin) LOW"],
+    "content": "Pattern Note: Low Hemoglobin accompanied by enlarged red blood cells (high MCV) is a macrocytic pattern, frequently linked to Vitamin B12 or folate deficiency."
+  },
+  {
+    "id": "pattern_metabolic_syndrome",
+    "type": "clinical_pattern",
+    "title": "Elevated Triglycerides, Low HDL, and Elevated Glucose/HbA1c",
+    "tags": ["Triglycerides HIGH", "HDL Cholesterol LOW", "HbA1c (Glycated Hemoglobin) HIGH", "Fasting Blood Glucose HIGH"],
+    "content": "Pattern Note: The combination of elevated triglycerides, low protective HDL cholesterol, and elevated blood sugar markers (HbA1c or fasting glucose) aligns with insulin resistance and cardiometabolic risk."
+  },
+  {
+    "id": "pattern_hepatocellular_stress",
+    "type": "clinical_pattern",
+    "title": "Elevated ALT (SGPT) and AST (SGOT)",
+    "tags": ["ALT (SGPT) HIGH", "AST (SGOT) HIGH"],
+    "content": "Pattern Note: Concurrent elevation of liver enzymes ALT (SGPT) and AST (SGOT) reflects hepatocellular irritation, commonly seen with fatty liver (MASLD/NAFLD), viral hepatitis, alcohol use, or medication effects."
+  },
+  {
+    "id": "pattern_thyroid_hypo",
+    "type": "clinical_pattern",
+    "title": "Elevated TSH with Low Free T4",
+    "tags": ["TSH (Thyroid Stimulating Hormone) HIGH", "Free T4 (FT4) LOW"],
+    "content": "Pattern Note: High TSH paired with low Free T4 indicates overt primary hypothyroidism, whereas high TSH with normal Free T4 suggests subclinical hypothyroidism."
+  },
+  {
+    "id": "pattern_renal_azotemia",
+    "type": "clinical_pattern",
+    "title": "Elevated Serum Creatinine and Blood Urea / BUN",
+    "tags": ["Serum Creatinine HIGH", "Blood Urea HIGH", "Blood Urea Nitrogen (BUN) HIGH", "Estimated GFR (eGFR) LOW"],
+    "content": "Pattern Note: Concurrent elevation of Creatinine and Urea/BUN indicates reduced renal clearance or dehydration and warrants clinical correlation with hydration status and eGFR."
+  }
+]
